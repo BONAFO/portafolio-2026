@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfolio — Desarrollador Full Stack
 
-## Getting Started
+Portfolio personal desarrollado para presentar mi perfil como desarrollador Full Stack, mostrar mis proyectos y compartir las soluciones digitales que creo.
 
-First, run the development server:
+El sitio reúne distintos trabajos, experimentos y desarrollos personales en una experiencia interactiva, con una identidad visual propia y una interfaz adaptada a dispositivos desktop y mobile.
+
+## Tecnologías
+
+- **Next.js:** framework principal para el desarrollo de la aplicación.
+- **React:** construcción de interfaces y componentes.
+- **JavaScript:** lógica y funcionalidades de la aplicación.
+- **Tailwind CSS:** estilos y diseño responsive.
+- **CSS:** animaciones y personalizaciones visuales.
+- **next/font:** optimización y carga de tipografías.
+
+## Características
+
+- Diseño responsive para desktop y mobile.
+- Navegación entre secciones mediante un sistema de transiciones.
+- Presentación de proyectos y trabajos realizados.
+- Galería de imágenes generadas con inteligencia artificial.
+- Animaciones e interacciones personalizadas.
+- Identidad visual basada en una estética tecnológica.
+
+## Instalación
+
+Cloná el repositorio:
+
+```bash
+git clone https://github.com/BONAFO/portafolio-2026
+```
+
+Ingresá a la carpeta:
+
+```bash
+cd portafolio-2026
+```
+
+Instalá las dependencias:
+
+```bash
+npm install
+```
+
+## Desarrollo
+
+Iniciá el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrí [http://localhost:3000] en tu navegador.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Los cambios realizados en el código se reflejan automáticamente.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Producción
 
-## Learn More
+Generar la compilación optimizada:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Ejecutar la versión de producción:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+## Demo online
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Podés visitar la versión desplegada del portfolio desde el siguiente enlace:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🌐 [Ver portfolio online](https://portafolio-2026-steel.vercel.app/)
+
+
+## Autor
+
+**Bruno Giuliano Bonasif Colloca**
+
+Desarrollador Full Stack
+
+Portfolio personal — Proyectos, desarrollo web y experimentación tecnológica.
+
+
