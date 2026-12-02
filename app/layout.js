@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 const SITE = {
-  name: "Bruno",
+  name: "Bonafo",
   title: "Bruno | Desarrollador Full Stack",
   description:
     "Desarrollador Full Stack especializado en crear sitios web, experiencias digitales y soluciones a medida.",
